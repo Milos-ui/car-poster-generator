@@ -1,0 +1,31 @@
+{
+  "heading": "Our",
+  "subheading": "Garage",
+  "footer": "Every car of a lifetime · 1978 to today",
+  "cars": [
+    {
+      "shape": "wagon-classic",
+      "year": "1978",
+      "title": "The first one",
+      "note": "Saved up for it"
+    },
+    {
+      "shape": "sedan-classic",
+      "year": "1989",
+      "title": "The wedding car",
+      "note": "Flowers on the hood"
+    },
+    {
+      "shape": "wagon-estate",
+      "year": "1998",
+      "title": "The family car",
+      "note": "Road trips and a dog"
+    },
+    {
+      "shape": "wagon-modern",
+      "year": "2019",
+      "title": "The current one",
+      "note": "Finally heated seats"
+    }
+  ]
+}
